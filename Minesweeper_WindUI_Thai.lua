@@ -1,3 +1,4 @@
+-- ฟรีซอสเนื่องจากใช้aiในการทํา
 -- V13
 -- Services
 local Players = game:GetService("Players")
